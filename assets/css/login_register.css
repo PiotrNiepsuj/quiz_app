@@ -1,0 +1,162 @@
+/* Author: Ignacy Aleksander Setlak */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Open Sans", sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+    font-size: 2rem;
+}
+
+body.error h1{
+    margin: auto;
+}
+
+ul {
+    list-style-type: none;
+    margin-bottom: 2rem;
+}
+
+li {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1rem;
+    transition: background-color 0.2s;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li:hover {
+    background-color: #fafafa;
+}
+
+a {
+    text-decoration: none;
+    color: #e74c3c;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+    margin-left: 10px;
+}
+
+a:hover {
+    background-color: #fee2e2;
+    color: #c0392b;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 7px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus,
+input:focus {
+    border-color: #3498db;
+}
+
+input[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+#message{
+    color: #e74c3c;
+    min-height: 1rem;
+    text-align: center;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #7f8c8d;
+    text-decoration: underline;
+    font-weight: normal;
+    background: none;
+    width: auto;
+    height: auto;
+    display: inline;
+}
+
+footer a:hover {
+    color: #3498db;
+    background: none;
+    transform: none;
+}
+
+body.footer-bottom footer{
+    position: fixed;
+    bottom: 0;
+}
+
+.log-in-link {
+    margin-top: 15px;
+    color: #2563eb;
+    font-size: 24px;
+}
+
+.log-in-link:hover {
+    color: #2563eb;
+    background-color: inherit;
+    text-decoration: underline;
+}

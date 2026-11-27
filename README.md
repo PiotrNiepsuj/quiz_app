@@ -1,1 +1,1 @@
-# quiz_app
+# aplikacja-quizowa

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Aplikacja Edukacyjna</title>
+    <meta name="description"
+          content="FiszQuiz to innowacyjna platforma edukacyjna, która łączy w sobie efektywność fiszek z interaktywnością quizów.">
+    <meta name="keywords"
+          content="fiszki, quizy, nauka, edukacja">
+    <meta name="robots" content="all">
+    <link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
+</head>
+
+<body>
+    <p>Ładowanie...</p>
+    <script>
+        // Pobierz quiz_id z URL i redirect na settings.php
+        const params = new URLSearchParams(window.location.search);
+        const quizId = params.get('quiz_id') || 1;
+        window.location.href = `settings.php?quiz_id=${quizId}`;
+    </script>
+</body>
+
+</html>

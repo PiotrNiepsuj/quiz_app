@@ -1,0 +1,11 @@
+<?php
+return [
+    'host' => 'host IP',
+    'db_name' => 'database name',
+    'user' => 'username',
+    'password' => 'password',
+    'stmp_host' => 'stmp host - site',
+    'stmp_user' => 'stmp username',
+    'stmp_pass' => 'stmp password',
+    'stmp_port' => 'stmp port'
+];

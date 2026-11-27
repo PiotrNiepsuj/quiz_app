@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ustawienia Quizu</title>
+    <meta name="description"
+          content="FiszQuiz to innowacyjna platforma edukacyjna, która łączy w sobie efektywność fiszek z interaktywnością quizów.">
+    <meta name="keywords"
+          content="fiszki, quizy, nauka, edukacja">
+    <meta name="robots" content="all">
+    <link rel="icon" type="image/x-icon" href="assets/images/logo.ico">
+</head>
+
+<body>
+    <h1>Wybierz tryb quizu</h1>
+
+    <div id="modeSelector">
+        <button class="mode-button" data-mode="sequential">
+            <h3>Sekwencyjnie</h3>
+            <p>Pytania w ustalonej kolejności</p>
+        </button>
+        <button class="mode-button" data-mode="random">
+            <h3>Losowo</h3>
+            <p>Pytania w losowej kolejności</p>
+        </button>
+    </div>
+
+    <button id="startButton" disabled>Rozpocznij Quiz</button>
+
+    <script>
+        // Ustawienia quizu
+        const quizId = new URLSearchParams(window.location.search).get('quiz_id') || 1;
+        let selectedMode = null;
+
+        const modeButtons = document.querySelectorAll('.mode-button');
+        const startButton = document.getElementById('startButton');
+
+        // Wybór trybu
+        modeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                modeButtons.forEach(btn => btn.style.border = 'none');
+                button.style.border = '2px solid #667eea';
+                selectedMode = button.dataset.mode;
+                startButton.disabled = false;
+            });
+        });
+
+        // Start quizu
+        startButton.addEventListener('click', () => {
+            if (selectedMode) {
+                // Zapisz do sessionStorage
+                sessionStorage.setItem('quizMode', selectedMode);
+                sessionStorage.setItem('quizId', quizId);
+
+                // Przejdź do quizu
+                window.location.href = `quiz.php?quiz_id=${quizId}&mode=${selectedMode}`;
+            }
+        });
+    </script>
+</body>
+
+</html>
